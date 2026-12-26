@@ -1,0 +1,41 @@
+[
+  {
+    "seed": 1,
+    "status": "completed",
+    "steps": 2,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "errors_recovered": 0,
+    "answers_rejected": 0,
+    "wall_seconds": 3.9,
+    "llm_seconds": 3.9,
+    "output_tokens": 128,
+    "answer": "The wine dataset has 178 samples, 13 features, and 3 classes. There are no missing values."
+  },
+  {
+    "seed": 2,
+    "status": "completed",
+    "steps": 3,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "errors_recovered": 0,
+    "answers_rejected": 0,
+    "wall_seconds": 4.7,
+    "llm_seconds": 4.7,
+    "output_tokens": 160,
+    "answer": "The wine dataset has 178 samples, 13 features, and 3 classes. There are no missing values."
+  },
+  {
+    "seed": 3,
+    "status": "completed",
+    "steps": 3,
+    "tool_calls": 1,
+    "tool_errors": 0,
+    "errors_recovered": 0,
+    "answers_rejected": 0,
+    "wall_seconds": 5.1,
+    "llm_seconds": 5.1,
+    "output_tokens": 169,
+    "answer": "The wine dataset has 178 samples, 13 features, and 3 classes. There are no missing values in the dataset."
+  }
+]

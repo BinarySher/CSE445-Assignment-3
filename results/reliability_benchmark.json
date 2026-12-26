@@ -1,0 +1,41 @@
+[
+  {
+    "seed": 1,
+    "status": "completed",
+    "steps": 9,
+    "tool_calls": 8,
+    "tool_errors": 0,
+    "errors_recovered": 0,
+    "answers_rejected": 0,
+    "wall_seconds": 37.9,
+    "llm_seconds": 35.7,
+    "output_tokens": 834,
+    "answer": "| Dataset | Model | CV Mean Accuracy | CV Std | Test Accuracy |\n| --- | --- | --- | --- | --- |\n| wine | decision_tree | 0.8821 | 0.0421 | 0.9444 |\n| wine | logistic_regression | 0.9833 | 0.0152 | 0.9722 |\n| wine | random_forest | 0.9775 | 0.0238 | 1.0 |\n| breast_cancer | decision_tree | 0.9227 | 0.033 | 0.9386 |\n| breast_cancer | logistic_regression | 0.9737 | 0.0186 | 0.9825 |\n| breast_cancer | random_forest | 0.9543 | 0.0168 | 0.9561 |\n\n| Dataset | Best Model | Lead | p_value | Significant (yes/no) | Lowest Variance Model |\n| --- | --- | --- | --- | --- | --- |\n| wine | logistic_regression | 0.0059 | 0.7922 | no | logistic_regression |\n| breast_cancer | logistic_regression | 0.0193 | 0.0399 | yes | random_forest |\n\nRecommendation: Based on the results, logistic_regression is the best model for both wine and breast_cancer datasets. For breast_cancer, logistic_regression is significantly better than random_forest, making it the best model for screening. However, for wine, logistic_regression's lead over random_forest is not statistically significant, and random_forest performs equally well on the test set."
+  },
+  {
+    "seed": 2,
+    "status": "completed",
+    "steps": 10,
+    "tool_calls": 8,
+    "tool_errors": 0,
+    "errors_recovered": 0,
+    "answers_rejected": 0,
+    "wall_seconds": 41.8,
+    "llm_seconds": 39.8,
+    "output_tokens": 912,
+    "answer": "| Dataset | Model | CV Mean Accuracy | CV Std | Test Accuracy |\n| --- | --- | --- | --- | --- |\n| wine | decision_tree | 0.8821 | 0.0421 | 0.9444 |\n| wine | logistic_regression | 0.9833 | 0.0152 | 0.9722 |\n| wine | random_forest | 0.9775 | 0.0238 | 1.0 |\n| breast_cancer | decision_tree | 0.9227 | 0.033 | 0.9386 |\n| breast_cancer | logistic_regression | 0.9737 | 0.0186 | 0.9825 |\n| breast_cancer | random_forest | 0.9543 | 0.0168 | 0.9561 |\n\n| Dataset | Best Model | Lead | p_value | Significant (yes/no) | Lowest Variance Model |\n| --- | --- | --- | --- | --- | --- |\n| wine | logistic_regression | 0.0059 | 0.7922 | no | logistic_regression |\n| breast_cancer | logistic_regression | 0.0193 | 0.0399 | yes | random_forest |\n\nRecommendation: Based on the results, logistic_regression is the best model for both datasets, but its lead over random_forest in breast_cancer is statistically significant. For wine, logistic_regression is the best model, but its lead over random_forest is not statistically significant. Random_forest performs better than decision_tree and logistic_regression in breast_cancer, but its lead over logistic_regression is statistically significant."
+  },
+  {
+    "seed": 3,
+    "status": "completed",
+    "steps": 10,
+    "tool_calls": 8,
+    "tool_errors": 0,
+    "errors_recovered": 0,
+    "answers_rejected": 0,
+    "wall_seconds": 44.9,
+    "llm_seconds": 43.1,
+    "output_tokens": 909,
+    "answer": "| Dataset | Model | CV Mean Accuracy | CV Std | Test Accuracy |\n| --- | --- | --- | --- | --- |\n| wine | decision_tree | 0.8821 | 0.0421 | 0.9444 |\n| wine | logistic_regression | 0.9833 | 0.0152 | 0.9722 |\n| wine | random_forest | 0.9775 | 0.0238 | 1.0 |\n| breast_cancer | decision_tree | 0.9227 | 0.033 | 0.9386 |\n| breast_cancer | logistic_regression | 0.9737 | 0.0186 | 0.9825 |\n| breast_cancer | random_forest | 0.9543 | 0.0168 | 0.9561 |\n\n| Dataset | Best Model | Lead | p_value | Significant (yes/no) | Lowest Variance Model |\n| --- | --- | --- | --- | --- | --- |\n| wine | logistic_regression | 0.0059 | 0.7922 | no | logistic_regression |\n| breast_cancer | logistic_regression | 0.0193 | 0.0399 | yes | random_forest |\n\nRecommendation: Based on the results, logistic_regression is the best model for both wine and breast_cancer datasets. For breast_cancer, logistic_regression is significantly better than random_forest, making it the best model for screening. For wine, logistic_regression has a smaller lead over random_forest, but the difference is not statistically significant."
+  }
+]

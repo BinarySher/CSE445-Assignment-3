@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+.vscode/
+
+# Course material, not ours to publish
+CSE 445 Machine Learning - Assignment*.pdf
